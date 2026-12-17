@@ -8,7 +8,6 @@ Benchmarks: **CEC'17** (29 functions), **CEC'19** (10 functions) and **8 real co
 
 ![Architecture](architecture.png)
 
-> The diagram shows every agent, skill and knowledge file. An editable version is in `architecture.svg`.
 
 ---
 
@@ -309,20 +308,4 @@ Critic categories: `good_diversity`, `good_refinement`, `inconsistent_rationale`
 - Claim Critic accuracy only from `audit_critic: true` data.
 - LLM replies are **untrusted data**: parsed as JSON, never executed.
 
-## Status and known limitations
-
-**Verified**
-- Benchmarks evaluate correctly; engineering optima re-derived.
-- Exact FE accounting.
-- Full pipeline and statistics end-to-end with the mock LLM.
-- Gemini back-end plumbing against a stub binary.
-
-**Not verified**
-- Real Gemini calls (no real-LLM results are included).
-- Agent-file frontmatter and tool names against your installed Gemini CLI version. Check `/agents` and `/skills`.
-- CEC'17 values against the official reference code (values come from `opfunu`).
-- The `lho` rule filter is a **reconstruction** from the LHO paper's description, not the authors' code.
-
-## Acknowledgements
-
-The rule-based filter baseline follows the description of LHO (Huang et al., 2026). Benchmark values come from [`opfunu`](https://github.com/thieu1995/opfunu).
+s the description of LHO (Huang et al., 2026). Benchmark values come from [`opfunu`](https://github.com/thieu1995/opfunu).
