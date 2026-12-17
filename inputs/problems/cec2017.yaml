@@ -1,0 +1,4 @@
+# All 29 CEC'17 functions (official ids F1, F3-F30). `func` may be `all`, an id, or a list. Change `dim` to 10/30/50/100.
+suite: cec2017
+func: all
+dim: 10

@@ -1,0 +1,14 @@
+# Plumbing test with the mock LLM (NOT scientific). Runs in seconds.
+experiment_id: smoke_mock
+problems:
+  - {suite: cec2017, func: 1, dim: 10}
+  - {suite: cec2019, func: 4}
+  - {suite: engineering, name: pressure_vessel}
+methods: [ea, lho, single_agent, mas, mas_no_critic, mas_no_explorer, mas_no_exploiter, mas_no_ea]
+runs: 3
+NP: 20
+max_fes: 1000
+n_explore: 3
+n_exploit: 3
+audit_critic: true
+llm: {backend: mock}

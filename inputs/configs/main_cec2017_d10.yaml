@@ -1,0 +1,12 @@
+# All 29 CEC'17 functions, D=10, equal FE budget, 30 runs.
+experiment_id: main_cec2017_d10
+problems: [inputs/problems/cec2017.yaml]
+methods: [ea, lho, single_agent, mas]
+runs: 30
+seed0: 2000
+NP: 20
+max_fes: 5000
+n_explore: 3
+n_exploit: 3
+jobs: 4
+llm: {backend: gemini_cli, model: gemini-2.5-flash, timeout: 180, retries: 2}

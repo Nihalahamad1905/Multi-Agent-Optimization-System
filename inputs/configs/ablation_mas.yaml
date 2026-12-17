@@ -1,0 +1,12 @@
+experiment_id: ablation_mas
+problems:
+  - {suite: cec2017, func: [1, 5, 10, 21], dim: 10}
+  - {suite: engineering, name: [pressure_vessel, speed_reducer]}
+methods: [mas, mas_no_critic, mas_hrm_critic, mas_llm_critic, mas_no_explorer, mas_no_exploiter, mas_no_ea, mas_fixed_alloc]
+runs: 20
+seed0: 5000
+NP: 20
+max_fes: 3000
+audit_critic: true
+jobs: 4
+llm: {backend: gemini_cli, model: gemini-2.5-flash}

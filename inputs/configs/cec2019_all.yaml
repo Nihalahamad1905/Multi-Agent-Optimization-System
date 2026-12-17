@@ -1,0 +1,11 @@
+experiment_id: cec2019_all
+problems: [inputs/problems/cec2019.yaml]
+methods: [ea, lho, single_agent, mas]
+runs: 20
+seed0: 3000
+NP: 20
+max_fes: 3000
+n_explore: 3
+n_exploit: 3
+jobs: 4
+llm: {backend: gemini_cli, model: gemini-2.5-flash}

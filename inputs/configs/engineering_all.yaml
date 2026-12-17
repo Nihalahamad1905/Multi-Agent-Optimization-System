@@ -1,0 +1,13 @@
+# Real constrained engineering problems (8). Deb feasibility rules everywhere.
+experiment_id: engineering_all
+problems: [inputs/problems/engineering.yaml]
+methods: [ea, lho, single_agent, mas]
+runs: 20
+seed0: 4000
+NP: 20
+max_fes: 3000
+n_explore: 3
+n_exploit: 3
+audit_critic: true       # also measures Critic precision/recall (ground truth, not charged to the budget)
+jobs: 4
+llm: {backend: gemini_cli, model: gemini-2.5-flash}

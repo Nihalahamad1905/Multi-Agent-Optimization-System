@@ -1,0 +1,2 @@
+suite: custom
+module: inputs/problems/custom/template_problem.py

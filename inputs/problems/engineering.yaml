@@ -1,0 +1,4 @@
+# Real constrained engineering problems. `name`: all | one name | list
+# tension_spring, pressure_vessel, welded_beam, three_bar_truss, speed_reducer, himmelblau, process_synthesis, gas_compressor
+suite: engineering
+name: all

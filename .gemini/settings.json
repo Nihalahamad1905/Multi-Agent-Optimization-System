@@ -1,0 +1,12 @@
+{
+  "general": { "previewFeatures": true },
+  "context": { "fileName": ["GEMINI.md"] },
+  "experimental": { "enableAgents": true },
+  "agents": {
+    "overrides": {
+      "explorer":   { "runConfig": { "maxTurns": 3 } },
+      "exploiter":  { "runConfig": { "maxTurns": 3 } },
+      "critic":     { "runConfig": { "maxTurns": 3 } }
+    }
+  }
+}

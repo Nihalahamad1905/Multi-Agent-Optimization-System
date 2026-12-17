@@ -1,0 +1,15 @@
+# PILOT: CEC'17 D=10, one function per landscape class, real Gemini via headless CLI.
+# Estimate cost first: python .gemini/skills/evo-engine/scripts/estimate_cost.py inputs/configs/pilot_cec2017.yaml
+experiment_id: pilot_cec2017
+problems:
+  - {suite: cec2017, func: [1, 4, 5, 10, 12, 21], dim: 10}   # unimodal, 2x multimodal, deceptive, hybrid, composition
+methods: [ea, lho, single_agent, mas]
+runs: 5
+seed0: 1000
+NP: 20
+max_fes: 1500            # official CEC: 10000*D = 100000
+n_explore: 3
+n_exploit: 3
+max_llm_calls: 12000
+jobs: 4
+llm: {backend: gemini_cli, model: gemini-2.5-flash, timeout: 180, retries: 2}

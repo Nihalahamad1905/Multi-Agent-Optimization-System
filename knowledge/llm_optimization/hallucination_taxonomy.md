@@ -1,0 +1,2 @@
+# Hallucination taxonomy (L0-L6)
+Use when: classifying Critic reasons or writing the error-analysis section. L0 format, L1 mechanical (HRM), L2 numeric pattern, L3 rationale mismatch, L4 unsupported direction, L5 stage mismatch, L6 fake fitness. The Critic categories map: redundant->L1, boundary_artifact->L1, degenerate_pattern->L2, inconsistent_rationale->L3, unsupported_direction->L4, wrong_step_size->L5.
