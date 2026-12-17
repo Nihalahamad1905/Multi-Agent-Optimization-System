@@ -27,7 +27,6 @@ Benchmarks: **CEC'17** (29 functions), **CEC'19** (10 functions) and **8 real co
 - [Outputs and analysis](#outputs-and-analysis)
 - [Agent message contract](#agent-message-contract)
 - [Design rules](#design-rules)
-- [Status and known limitations](#status-and-known-limitations)
 
 ---
 
